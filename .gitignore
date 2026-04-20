@@ -1,0 +1,14 @@
+.idea/
+
+
+# Virtual environments
+.venv
+/.python-version
+
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
